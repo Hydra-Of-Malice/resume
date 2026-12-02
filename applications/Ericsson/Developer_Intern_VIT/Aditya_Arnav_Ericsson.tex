@@ -1,0 +1,64 @@
+% Ericsson Intern_VIT (794818) Developer variant. Facts and limits: tailoring-notes.md.
+% Build through build_resume.py with XeLaTeX to preserve the verified layout.
+\documentclass[10pt]{article}
+\usepackage[a4paper,left=39.6bp,right=39.6bp,top=30bp,bottom=30bp]{geometry}
+\usepackage{fontspec}
+\IfFontExistsTF{Calibri}{\setmainfont{Calibri}}{\IfFontExistsTF{Carlito}{\setmainfont{Carlito}}{\setmainfont{TeX Gyre Heros}}}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Aditya Arnav Resume},pdfauthor={Aditya Arnav},pdfsubject={Ericsson Intern_VIT 794818 Developer}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1em}
+\raggedright
+\newcommand{\resumesection}[1]{\par\vspace{8bp}{\fontsize{11bp}{13bp}\selectfont\bfseries #1\par}\vspace{3bp}\hrule height .65bp\vspace{4bp}}
+\newcommand{\entry}[2]{\par #1\hfill #2\par}
+\newcommand{\nextentry}[2]{\par\vspace{5bp}\entry{#1}{#2}}
+\newcommand{\bulletitem}[1]{\par\vspace{.6bp}\begingroup\hangindent=11.52bp\hangafter=1\noindent\makebox[11.52bp][l]{\textbullet}#1\par\endgroup}
+\begin{document}
+\fontsize{10.25bp}{12.4bp}\selectfont
+{\centering
+{\fontsize{19bp}{22bp}\selectfont\bfseries ADITYA ARNAV\par}
+\vspace{1bp}
+{\fontsize{10.8bp}{13bp}\selectfont\bfseries AI Engineer | Software Design, Integration and Cloud\par}
+\vspace{2bp}
+{\fontsize{9bp}{11bp}\selectfont Bengaluru, India | +91-8102729084 | \href{mailto:mr.aditya30112003@gmail.com}{mr.aditya30112003@gmail.com}\par}
+{\fontsize{9bp}{11bp}\selectfont \href{https://www.adityaarnav.site/}{Portfolio: adityaarnav.site} | \href{https://www.linkedin.com/in/aditya-arnav-76a0222a1}{linkedin.com/in/aditya-arnav-76a0222a1} | \href{https://github.com/Hydra-Of-Malice}{GitHub: Hydra-Of-Malice}\par}}
+
+\resumesection{SUMMARY}
+B.Tech student at VIT Vellore and AI Engineer at Zapper Edge who takes products from requirements and system design through integration, testing, deployment and documentation. Built multi-service Python, Go and React systems with Docker, CI/CD and zero-downtime releases, running in production on Azure, with working knowledge of AWS. Shares work through READMEs, runnable demos, typed clients and write-ups, and collaborates in small teams at 10+ hackathons. Graduating in 2027 and based in Bengaluru.
+
+\resumesection{SKILLS}
+\textbf{Design and integration:} requirements analysis, system and architecture design, service integration, REST/OpenAPI, microservices, evaluation suites, technical documentation\par
+\textbf{Cloud and delivery:} Azure, AWS, Docker, Docker Compose, Nginx, GitHub Actions CI/CD, Vercel, zero-downtime deploys, Git, Agile\par
+\textbf{Programming and data:} Python, Go, TypeScript, JavaScript, Java, C++, SQL, FastAPI, Django, Node.js, React, PostgreSQL, Redis, MongoDB, Neo4j\par
+
+\resumesection{EXPERIENCE}
+\entry{\textbf{Zapper Edge LLC} | Artificial Intelligence Engineer}{Sep 2026 - Present}
+\bulletitem{Designed and built a production meeting-intelligence platform (FastAPI microservices, Faster-Whisper, Azure OpenAI and Azure AI Foundry), integrating automated Google Meet and Zoom bots; reached 90\% bot-connection reliability.}
+\bulletitem{Redesigned the asynchronous pipeline (Redis, PostgreSQL, Docker Compose, Nginx), cutting post-meeting processing overhead by 70\% and supporting 10+ concurrent sessions with health checks and zero-downtime restarts.}
+\bulletitem{Led a client document-intelligence platform: OCR, rule-based classification across \textasciitilde1,500 document types and an LLM verification tier, with low-confidence pages routed to human review.}
+\nextentry{\textbf{Zapper Edge LLC} | Software Builder - 1 Intern}{May 2026 - Aug 2026}
+\bulletitem{Built the FastAPI backend, Whisper speech-to-text integration and React dashboard, taking the work from prototype to a complete pipeline.}
+\nextentry{\textbf{BlankSage} | Software Engineer Intern}{May 2026 - Jun 2026}
+\bulletitem{Delivered a Go/React settings module and report-export engine for 100+ active users, cutting report-processing time by 60\%; fixed 15+ critical issues and improved GitHub Actions CI/CD.}
+\nextentry{\textbf{E Soft Technologies} | Software Development Intern}{Jun 2025 - Jul 2025}
+\bulletitem{Built Django and SQL hotel workflow automation with OpenCV, automating occupancy checks for 3 room categories.}
+
+\resumesection{PROJECTS}
+\entry{\textbf{RelayProof: Shadow Testing for the Bifrost Gateway} | Go, TypeScript}{Winner, Global AI Hackathon by Bifrost}
+\bulletitem{Co-built a plugin and HTTP API that integrates into an existing Go gateway and samples live requests for candidate-model testing, at about 100 ns overhead for unsampled requests; added weighted routing with automatic canary rollback.}
+\bulletitem{Packaged for other developers: OpenAPI spec, typed TypeScript client, live console and a key-free demo, all covered by tests and CI.}
+\nextentry{\textbf{Kavach: Safety Gateway for AI Agents} | Python, MCP, FastAPI, React}{HackIndia AgentVerse '26}
+\bulletitem{Co-built a policy gateway with human approval and a tamper-evident audit log; wrote a 51-scenario evaluation suite (31 attacks) that cut attack success from 100\% to 0\% with under 1 ms added per call.}
+\nextentry{\textbf{Same Model, Different Language, Different Safety} | PyTorch, Transformers}{Lexsi Labs AI Safety Hackathon}
+\bulletitem{Measured per-language safety drift against a random-layer control; released checkpoints and evaluation data on Hugging Face with a CI-tested reproduction notebook and write-up.}
+
+\resumesection{COLLABORATION AND COMMUNITY}
+\bulletitem{Hackathon wins: Global AI Hackathon by Bifrost (Maxim AI); Neo4j Graph Builder Build Sprint, Bengaluru; Best Use of Sarvam, Hacktoberfest Hack Day Bengaluru. Finale team at hackFront India 2026 (IIIT-Delhi).}
+\bulletitem{Publishes projects with READMEs and runnable demos; macOS support merged into portfind. Outreach Head, VIT Cycling Club. Co-inventor on two patent filings.}
+
+\resumesection{EDUCATION}
+\entry{\textbf{Vellore Institute of Technology, Vellore}}{2023 - 2027}
+B.Tech, Computer Science and Engineering and Business Systems | \textbf{CGPA: 8.77/10}
+\end{document}

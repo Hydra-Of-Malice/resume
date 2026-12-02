@@ -8,6 +8,7 @@ Times use Asia/Kolkata (UTC+05:30). Timestamps are recorded processing times whe
 
 | Company | Latest user update recorded | Role / resume | Job description |
 | --- | --- | --- | --- |
+| [Ericsson](applications/Ericsson/README.md) | 2026-12-02 (processing time) | [Developer, Intern_VIT 794818](applications/Ericsson/Developer_Intern_VIT/) | Supplied JD screenshot preserved verbatim; resume and cover letter |
 | [Western Digital](applications/Western_Digital/README.md) | 2026-11-28 02:26:25 +05:30 | [PMO Intern](applications/Western_Digital/PMO_Intern/) | Researched IT PMO Project Analyst Intern role; third-party listing expired, official route preserved |
 | [Rox](applications/Rox/README.md) | 2026-11-22 20:40:24 +05:30 | [Backend Platform Engineer BLR](applications/Rox/Backend_Platform_Engineer_BLR/) | Broad hiring screenshot; researched Bengaluru role, application plan and outreach drafts |
 | [Swish](applications/Swish/README.md) | 2026-11-22 20:16:36 +05:30 | [Frontend and application workflow internship](applications/Swish/Frontend_Engineering_Intern/) | Supplied internship post; formatting revised with section dividers and aligned dates |
